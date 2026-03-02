@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaCap Investments | Institutional-Grade Portfolio Management</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo" onclick="go('home')">Nova<span>Cap</span></div>
+  <ul id="nav-list">
+    <li><a id="n-home" class="active" onclick="go('home')">Home</a></li>
+    <li><a onclick="go('home')">About</a></li>
+    <li><a id="n-packages" onclick="go('packages')">Packages</a></li>
+    <li><a onclick="go('home');sScroll('svc')">Services</a></li>
+    <li><a id="n-contact" onclick="go('contact')">Contact</a></li>
+    <li><a class="nav-cta" onclick="go('packages')">Get Started</a></li>
+  </ul>
+  <div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</nav>
+
+<div class="ticker-wrap">
+  <div class="ticker">
+    <span class="ticker-item"><span class="tsym">BTC/USD</span>&nbsp;<span>$67,240</span>&nbsp;<span class="tup">+2.4%</span></span>
+    <span class="ticker-item"><span class="tsym">ETH/USD</span>&nbsp;<span>$3,512</span>&nbsp;<span class="tup">+1.8%</span></span>
+    <span class="ticker-item"><span class="tsym">CRUDE OIL</span>&nbsp;<span>$78.34/bbl</span>&nbsp;<span class="tdn">-0.6%</span></span>
+    <span class="ticker-item"><span class="tsym">GOLD</span>&nbsp;<span>$2,318/oz</span>&nbsp;<span class="tup">+0.3%</span></span>
+    <span class="ticker-item"><span class="tsym">S&amp;P 500</span>&nbsp;<span>5,218</span>&nbsp;<span class="tup">+0.9%</span></span>
+    <span class="ticker-item"><span class="tsym">EUR/USD</span>&nbsp;<span>1.0847</span>&nbsp;<span class="tdn">-0.2%</span></span>
+    <span class="ticker-item"><span class="tsym">NAT GAS</span>&nbsp;<span>$2.41</span>&nbsp;<span class="tdn">-1.1%</span></span>
+    <span class="ticker-item"><span class="tsym">XAG/USD</span>&nbsp;<span>$27.82</span>&nbsp;<span class="tup">+0.5%</span></span>
+    <span class="ticker-item"><span class="tsym">BTC/USD</span>&nbsp;<span>$67,240</span>&nbsp;<span class="tup">+2.4%</span></span>
+    <span class="ticker-item"><span class="tsym">ETH/USD</span>&nbsp;<span>$3,512</span>&nbsp;<span class="tup">+1.8%</span></span>
+    <span class="ticker-item"><span class="tsym">CRUDE OIL</span>&nbsp;<span>$78.34/bbl</span>&nbsp;<span class="tdn">-0.6%</span></span>
+    <span class="ticker-item"><span class="tsym">GOLD</span>&nbsp;<span>$2,318/oz</span>&nbsp;<span class="tup">+0.3%</span></span>
+    <span class="ticker-item"><span class="tsym">S&amp;P 500</span>&nbsp;<span>5,218</span>&nbsp;<span class="tup">+0.9%</span></span>
+    <span class="ticker-item"><span class="tsym">EUR/USD</span>&nbsp;<span>1.0847</span>&nbsp;<span class="tdn">-0.2%</span></span>
+    <span class="ticker-item"><span class="tsym">NAT GAS</span>&nbsp;<span>$2.41</span>&nbsp;<span class="tdn">-1.1%</span></span>
+    <span class="ticker-item"><span class="tsym">XAG/USD</span>&nbsp;<span>$27.82</span>&nbsp;<span class="tup">+0.5%</span></span>
+  </div>
+</div>
+
+<!-- HOME -->
+<div id="p-home" class="page active">
+  <section class="hero">
+    <div class="hero-bg"></div><div class="hero-grid"></div>
+    <div class="hero-content reveal">
+      <div class="hero-badge"><i class="fa-solid fa-shield-halved"></i> Regulated · Singapore MAS Licensed</div>
+      <h1>Capital That Works<br><em>For You.</em></h1>
+      <p>NovaCap Investments offers institutional-grade portfolio management across Oil & Gas, Crypto, Real Estate, Stocks, Forex, and Agriculture, built for investors who expect professional returns.</p>
+      <div class="hero-btns">
+        <button class="btn-gold" onclick="go('packages')">View Packages</button>
+        <button class="btn-outline" onclick="sScroll('how')">How It Works</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats-bar">
+    <div class="stat-item"><span class="stat-num" data-t="8400">0</span><span class="stat-label">Active Investors</span></div>
+    <div class="stat-item"><span class="stat-num" data-t="52">0</span><span class="stat-label">Countries Supported</span></div>
+    <div class="stat-item"><span class="stat-num" data-t="2100" data-p="$" data-s="M">0</span><span class="stat-label">Assets Under Management</span></div>
+    <div class="stat-item"><span class="stat-num" data-t="99" data-s="%">0</span><span class="stat-label">Client Satisfaction</span></div>
+  </div>
+
+  <section class="section">
+    <div class="about-grid">
+      <div>
+        <span class="section-tag">Who We Are</span>
+        <h2 class="section-title">A New Standard<br>in Private Investing</h2>
+        <div class="divider"></div>
+        <p class="section-sub">Founded in Singapore in 2018, NovaCap brings together seasoned portfolio managers, quantitative analysts, and sector specialists. Our mandate: deliver consistent, transparent, risk-adjusted returns, whether you're a first-time investor or a high-net-worth individual.</p>
+        <button class="btn-gold" onclick="go('contact')">Speak to an Advisor</button>
+      </div>
+      <div class="about-features">
+        <div class="feature-card reveal"><span class="feature-icon"><i class="fa-solid fa-lock"></i></span><h4>Bank-Grade Security</h4><p>Client funds held in segregated accounts with multi-layer encryption and 2FA protection.</p></div>
+        <div class="feature-card reveal"><span class="feature-icon"><i class="fa-solid fa-chart-line"></i></span><h4>Real-Time Dashboard</h4><p>Monitor your portfolio, returns, and transactions in real time via web or mobile.</p></div>
+        <div class="feature-card reveal"><span class="feature-icon"><i class="fa-solid fa-globe"></i></span><h4>Global Reach</h4><p>Operating across 52 countries with local compliance teams ensuring full regulatory adherence.</p></div>
+        <div class="feature-card reveal"><span class="feature-icon"><i class="fa-solid fa-headset"></i></span><h4>Expert Support</h4><p>Dedicated relationship managers available 24/7 to guide your investment journey.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how-section" id="how">
+    <div style="text-align:center">
+      <span class="section-tag">Process</span>
+      <h2 class="section-title">Three Steps to Growth</h2>
+      <p class="section-sub" style="margin:0 auto">The simplest onboarding in the industry, go from sign-up to earning in minutes.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="step-num">01</div><h3>Create Account</h3><p>Register in under two minutes. Verify your identity securely and gain instant platform access.</p></div>
+      <div class="step"><div class="step-num">02</div><h3>Choose a Package</h3><p>Select the plan that matches your goals and fund your account with your preferred currency or crypto.</p></div>
+      <div class="step"><div class="step-num">03</div><h3>Watch It Grow</h3><p>Our expert traders and algorithms work your capital. Withdraw returns anytime with no lock-in penalties.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="svc">
+    <span class="section-tag">What We Invest In</span>
+    <h2 class="section-title">Diversified Across<br>Every Major Market</h2>
+    <div class="services-grid">
+      <div class="service-card reveal"><div class="service-img si-oil"></div><div class="service-body"><span class="service-tag">Energy</span><h3>Oil &amp; Gas</h3><p>Exposure to global energy markets through futures, ETFs, and equity positions in leading energy firms.</p><button class="service-link" onclick="go('packages')">Invest Now →</button></div></div>
+      <div class="service-card reveal"><div class="service-img si-crypto"></div><div class="service-body"><span class="service-tag">Digital Assets</span><h3>Cryptocurrency</h3><p>Managed crypto portfolios spanning Bitcoin, Ethereum, and select altcoins with algorithmic rebalancing.</p><button class="service-link" onclick="go('packages')">Invest Now →</button></div></div>
+      <div class="service-card reveal"><div class="service-img si-re"></div><div class="service-body"><span class="service-tag">Property</span><h3>Real Estate</h3><p>Fractional ownership in premium commercial and residential properties across Singapore, UAE, and the UK.</p><button class="service-link" onclick="go('packages')">Invest Now →</button></div></div>
+      <div class="service-card reveal"><div class="service-img si-stocks"></div><div class="service-body"><span class="service-tag">Equities</span><h3>Stocks</h3><p>Actively managed global equity portfolios targeting growth companies in tech, healthcare, and finance.</p><button class="service-link" onclick="go('packages')">Invest Now →</button></div></div>
+      <div class="service-card reveal"><div class="service-img si-forex"></div><div class="service-body"><span class="service-tag">Currency</span><h3>Forex</h3><p>Systematic FX strategies across major and emerging market currency pairs with controlled drawdown limits.</p><button class="service-link" onclick="go('packages')">Invest Now →</button></div></div>
+      <div class="service-card reveal"><div class="service-img si-agri"></div><div class="service-body"><span class="service-tag">Commodities</span><h3>Agriculture</h3><p>Investment in agricultural commodities and farmland REITs, a resilient, inflation-hedged asset class.</p><button class="service-link" onclick="go('packages')">Invest Now →</button></div></div>
+    </div>
+  </section>
+
+  <div class="cta-banner">
+    <div><h2>Ready to Grow Your Wealth?</h2><p>Join over 8,400 investors already benefiting from NovaCap's managed portfolios.</p></div>
+    <div class="cta-btns"><button class="btn-gold" onclick="go('packages')">View Packages</button><button class="btn-outline" onclick="go('contact')">Talk to Us</button></div>
+  </div>
+
+  <footer>
+    <div class="footer-grid">
+      <div><div class="footer-logo">Nova<span>Cap</span> Investments</div><p class="footer-about">A regulated investment management firm headquartered in Singapore, combining global expertise with cutting-edge technology to deliver consistent returns.</p><p class="footer-reg">Regulated by the Monetary Authority of Singapore (MAS) · License No. CMS101234</p></div>
+      <div class="footer-col"><h5>Company</h5><ul><li><a onclick="go('home')">Home</a></li><li><a>About Us</a></li><li><a>Leadership</a></li><li><a>Careers</a></li></ul></div>
+      <div class="footer-col"><h5>Invest</h5><ul><li><a onclick="go('packages')">Packages</a></li><li><a>Crypto</a></li><li><a>Real Estate</a></li><li><a>Forex</a></li></ul></div>
+      <div class="footer-col"><h5>Support</h5><ul><li><a onclick="go('contact')">Contact</a></li><li><a>FAQ</a></li><li><a>Legal</a></li><li><a>Privacy</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 NovaCap Investments Pte. Ltd. All rights reserved.</span><span>Singapore · London · Dubai</span></div>
+  </footer>
+</div>
+
+<!-- PACKAGES -->
+<div id="p-packages" class="page">
+  <div class="page-hero">
+    <span class="section-tag">Investment Plans</span>
+    <h1>Choose Your Package</h1>
+    <p>Transparent structures, realistic monthly returns, and no hidden charges. Pick the plan that fits your goals.</p>
+  </div>
+  <div class="section">
+    <div class="packages-grid">
+      <div class="pkg-card">
+        <span class="pkg-name">Starter Plan</span>
+        <div class="pkg-rate">5<span>%</span></div>
+        <p class="pkg-period">per month · paid monthly</p>
+        <div class="pkg-divider"></div>
+        <ul class="pkg-features">
+          <li>Min. deposit: <strong>$500</strong></li><li>Max. deposit: <strong>$9,999</strong></li>
+          <li>Target return: <strong>5% / month</strong></li><li>Min. term: <strong>3 months</strong></li>
+          <li>5% referral bonus</li><li>Email support</li><li>Portfolio dashboard</li>
+        </ul>
+        <button class="pkg-btn">Get Started</button>
+      </div>
+      <div class="pkg-card featured">
+        <div class="pkg-badge">Most Popular</div>
+        <span class="pkg-name">Growth Plan</span>
+        <div class="pkg-rate">10<span>%</span></div>
+        <p class="pkg-period">per month · paid monthly</p>
+        <div class="pkg-divider"></div>
+        <ul class="pkg-features">
+          <li>Min. deposit: <strong>$10,000</strong></li><li>Max. deposit: <strong>$49,999</strong></li>
+          <li>Target return: <strong>10% / month</strong></li><li>Min. term: <strong>6 months</strong></li>
+          <li>7% referral bonus</li><li>Priority 24/7 support</li>
+          <li>Advanced analytics</li><li>Dedicated account manager</li>
+        </ul>
+        <button class="pkg-btn">Get Started</button>
+      </div>
+      <div class="pkg-card">
+        <span class="pkg-name">Elite Plan</span>
+        <div class="pkg-rate">15<span>%</span></div>
+        <p class="pkg-period">per month · paid monthly</p>
+        <div class="pkg-divider"></div>
+        <ul class="pkg-features">
+          <li>Min. deposit: <strong>$50,000</strong></li><li>Max. deposit: <strong>$500,000</strong></li>
+          <li>Target return: <strong>15% / month</strong></li><li>Min. term: <strong>12 months</strong></li>
+          <li>10% referral bonus</li><li>White-glove concierge</li>
+          <li>Custom asset allocation</li><li>Quarterly strategy calls</li>
+        </ul>
+        <button class="pkg-btn">Get Started</button>
+      </div>
+    </div>
+    <div class="disclaimer">⚠️ <strong style="color:var(--white)">Risk Disclosure:</strong> All investments carry risk. Past performance does not guarantee future results. Returns stated are targets, not guarantees. Please read our full risk disclosure document before investing.</div>
+  </div>
+  <div class="compare-section">
+    <h3 class="compare-title">Plan Comparison</h3>
+    <div class="table-container">
+      <table>
+        <thead><tr><th>Feature</th><th>Starter</th><th>Growth</th><th>Elite</th></tr></thead>
+        <tbody>
+          <tr><td>Monthly Return (target)</td><td>5%</td><td>10%</td><td>15%</td></tr>
+          <tr><td>Minimum Deposit</td><td>$500</td><td>$10,000</td><td>$50,000</td></tr>
+          <tr><td>Referral Bonus</td><td>5%</td><td>7%</td><td>10%</td></tr>
+          <tr><td>Withdrawal Frequency</td><td>Monthly</td><td>Monthly</td><td>Weekly</td></tr>
+          <tr><td>Account Manager</td><td class="cross">–</td><td class="check">✦</td><td class="check">✦</td></tr>
+          <tr><td>Custom Allocation</td><td class="cross">–</td><td class="cross">–</td><td class="check">✦</td></tr>
+          <tr><td>Quarterly Strategy Calls</td><td class="cross">–</td><td class="cross">–</td><td class="check">✦</td></tr>
+          <tr><td>Priority Support</td><td class="cross">–</td><td class="check">✦</td><td class="check">✦</td></tr>
+          <tr><td>Advanced Analytics</td><td class="cross">–</td><td class="check">✦</td><td class="check">✦</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="faq-section">
+    <span class="section-tag">Common Questions</span>
+    <h2 class="section-title">Frequently Asked</h2>
+    <div class="faq-grid">
+      <div class="faq-item"><h4>How are returns generated?</h4><p>Our quantitative analysts and portfolio managers deploy capital across diversified asset classes, equities, crypto, commodities, and real estate, using active management strategies targeting consistent monthly returns.</p></div>
+      <div class="faq-item"><h4>When can I withdraw my funds?</h4><p>Starter and Growth clients can withdraw returns monthly. Elite clients have weekly withdrawal flexibility. Principal withdrawals are subject to each plan's minimum term.</p></div>
+      <div class="faq-item"><h4>Is my capital protected?</h4><p>Funds are held in segregated accounts never commingled with company operations. We operate under MAS regulation, which mandates strict capital protection standards and regular audits.</p></div>
+      <div class="faq-item"><h4>How does the referral program work?</h4><p>When someone you refer makes their first deposit, you earn a one-time referral bonus based on your plan tier. Bonuses are credited to your account within 48 hours.</p></div>
+    </div>
+  </div>
+  <footer>
+    <div class="footer-grid">
+      <div><div class="footer-logo">Nova<span>Cap</span> Investments</div><p class="footer-about">A regulated investment management firm delivering consistent, risk-managed returns across global markets.</p><p class="footer-reg">Regulated by MAS · License No. CMS101234</p></div>
+      <div class="footer-col"><h5>Company</h5><ul><li><a onclick="go('home')">Home</a></li><li><a>About</a></li><li><a>Careers</a></li></ul></div>
+      <div class="footer-col"><h5>Invest</h5><ul><li><a onclick="go('packages')">Packages</a></li><li><a>Crypto</a></li><li><a>Forex</a></li></ul></div>
+      <div class="footer-col"><h5>Support</h5><ul><li><a onclick="go('contact')">Contact</a></li><li><a>FAQ</a></li><li><a>Legal</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 NovaCap Investments Pte. Ltd. All rights reserved.</span><span>Singapore · London · Dubai</span></div>
+  </footer>
+</div>
+
+<!-- CONTACT -->
+<div id="p-contact" class="page">
+  <div class="page-hero">
+    <span class="section-tag">Get in Touch</span>
+    <h1>We're Here to Help</h1>
+    <p>Whether you're a prospective investor or an existing client, our team is available around the clock.</p>
+  </div>
+  <div class="section">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Reach Our Team</h3>
+        <p>Our advisors are available 24/7 across all time zones. Prefer a call? Fill the form and we'll reach out within one business day.</p>
+        <div class="contact-items">
+          <div class="contact-item reveal"><div class="contact-icon"><i class="fa-solid fa-envelope"></i></div><div class="contact-item-text"><span>Email</span><p>support@novacap-investments.com</p></div></div>
+          <div class="contact-item reveal"><div class="contact-icon"><i class="fa-solid fa-phone"></i></div><div class="contact-item-text"><span>Phone</span><p>+65 6800 1234 · Mon–Sun, 24hr</p></div></div>
+          <div class="contact-item reveal"><div class="contact-icon"><i class="fa-solid fa-comments"></i></div><div class="contact-item-text"><span>Live Chat</span><p>Available directly in your client dashboard</p></div></div>
+          <div class="contact-item reveal"><div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div><div class="contact-item-text"><span>Headquarters</span><p>1 Raffles Quay, #28-01, Singapore 048583</p></div></div>
+        </div>
+      </div>
+      <div class="contact-form">
+        <h3>Send Us a Message</h3>
+        <div class="form-row">
+          <div class="form-group"><label>First Name</label><input type="text" placeholder="John"></div>
+          <div class="form-group"><label>Last Name</label><input type="text" placeholder="Smith"></div>
+        </div>
+        <div class="form-group"><label>Email Address</label><input type="email" placeholder="john@example.com"></div>
+        <div class="form-group"><label>I'm interested in</label>
+          <select><option>General Inquiry</option><option>Starter Plan</option><option>Growth Plan</option><option>Elite Plan</option><option>Partnership / Referral</option><option>Account Support</option></select>
+        </div>
+        <div class="form-group"><label>Message</label><textarea placeholder="How can we help you?"></textarea></div>
+        <button class="btn-gold" style="width:100%" onclick="submitForm()">Send Message</button>
+        <div class="form-success" id="form-success">✦ &nbsp; Thank you! We'll be in touch within one business day.</div>
+      </div>
+    </div>
+  </div>
+  <div class="offices">
+    <div style="text-align:center"><span class="section-tag">Global Presence</span><h2 class="section-title">Our Offices</h2></div>
+    <div class="offices-grid">
+      <div class="office-card reveal"><h4><i class="fa-solid fa-building-columns"></i> Singapore (HQ)</h4><p>1 Raffles Quay, #28-01<br>Singapore 048583<br><br>+65 6800 1234</p></div>
+      <div class="office-card reveal"><h4><i class="fa-solid fa-landmark"></i> London</h4><p>22 Bishopsgate, 33rd Floor<br>London, EC2N 4BQ<br><br>+44 20 7946 0200</p></div>
+      <div class="office-card reveal"><h4><i class="fa-solid fa-city"></i> Dubai</h4><p>DIFC, Gate Avenue South<br>Dubai, UAE<br><br>+971 4 320 5600</p></div>
+    </div>
+  </div>
+  <footer>
+    <div class="footer-grid">
+      <div><div class="footer-logo">Nova<span>Cap</span> Investments</div><p class="footer-about">A regulated investment management firm delivering consistent, risk-managed returns across global markets.</p><p class="footer-reg">Regulated by MAS · License No. CMS101234</p></div>
+      <div class="footer-col"><h5>Company</h5><ul><li><a onclick="go('home')">Home</a></li><li><a>About</a></li><li><a>Careers</a></li></ul></div>
+      <div class="footer-col"><h5>Invest</h5><ul><li><a onclick="go('packages')">Packages</a></li><li><a>Crypto</a></li><li><a>Forex</a></li></ul></div>
+      <div class="footer-col"><h5>Support</h5><ul><li><a onclick="go('contact')">Contact</a></li><li><a>FAQ</a></li><li><a>Legal</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 NovaCap Investments Pte. Ltd. All rights reserved.</span><span>Singapore · London · Dubai</span></div>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
